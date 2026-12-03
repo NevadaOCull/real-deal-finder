@@ -15,6 +15,10 @@
   "date": "2026-11-18",
   "price": 3.28
  },
+ "amazon-B000K1KHB6": {
+  "date": "2026-12-03",
+  "price": 42.98
+ },
  "amazon-B0012SCXHW": {
   "date": "2026-11-16",
   "price": 37.8
@@ -183,6 +187,10 @@
   "date": "2026-11-23",
   "price": 520.0
  },
+ "amazon-B018YR4GYG": {
+  "date": "2026-12-03",
+  "price": 24.47
+ },
  "amazon-B01CKIZ8BA": {
   "date": "2026-10-25",
   "price": 88.2
@@ -323,6 +331,10 @@
   "date": "2026-11-26",
   "price": 67.99
  },
+ "amazon-B08ZYQTFYF": {
+  "date": "2026-12-03",
+  "price": 7.5
+ },
  "amazon-B09HS9M9FZ": {
   "date": "2026-11-23",
   "price": 499.9
@@ -428,12 +440,20 @@
   "price": 169.99
  },
  "amazon-B0CJCQYF4Q": {
-  "date": "2026-11-25",
-  "price": 72.19
+  "date": "2026-12-03",
+  "price": 72.14
+ },
+ "amazon-B0CJCRPKV9": {
+  "date": "2026-12-03",
+  "price": 162.13
  },
  "amazon-B0CL84PC2S": {
   "date": "2026-11-20",
   "price": 63.0
+ },
+ "amazon-B0CMH9MT2X": {
+  "date": "2026-12-03",
+  "price": 27.99
  },
  "amazon-B0CNKNZ1XS": {
   "date": "2026-11-30",
@@ -558,6 +578,10 @@
  "amazon-B0FQ642ZGY": {
   "date": "2026-11-22",
   "price": 8.17
+ },
+ "amazon-B0FRZZF4Y1": {
+  "date": "2026-12-03",
+  "price": 101.99
  },
  "amazon-B0FSNXD7YR": {
   "date": "2026-11-05",
